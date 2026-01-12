@@ -2,3 +2,4 @@ flask
 selenium
 supabase
 gunicorn
+webdriver-manager
